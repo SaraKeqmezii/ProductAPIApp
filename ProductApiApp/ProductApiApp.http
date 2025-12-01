@@ -1,0 +1,32 @@
+### Register (returns token)
+POST http://localhost:5123/api/auth/register
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "Password123!"
+}
+
+### Login (also returns token)
+POST http://localhost:5123/api/auth/login
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "Password123!"
+}
+
+### Get all products (anonymous)
+GET http://localhost:5123/api/products
+
+### Create product (requires Bearer token)
+POST http://localhost:5123/api/products
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "name": "Desk Lamp",
+  "category": "Electronics",
+  "price": 19.99,
+  "stockQuantity": 4
+}
