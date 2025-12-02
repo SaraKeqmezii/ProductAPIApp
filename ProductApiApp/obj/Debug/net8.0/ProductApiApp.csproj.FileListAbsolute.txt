@@ -81,3 +81,4 @@
 /Users/sarakeqmezi/Desktop/ProductApi_Submission_FixedKey/ProductApiApp/obj/Debug/net8.0/ProductApiApp.pdb
 /Users/sarakeqmezi/Desktop/ProductApi_Submission_FixedKey/ProductApiApp/obj/Debug/net8.0/ProductApiApp.genruntimeconfig.cache
 /Users/sarakeqmezi/Desktop/ProductApi_Submission_FixedKey/ProductApiApp/obj/Debug/net8.0/ref/ProductApiApp.dll
+/Users/sarakeqmezi/Desktop/ProductApi_Submission_FixedKey/ProductApiApp/obj/Debug/net8.0/ProductApiApp.sourcelink.json
